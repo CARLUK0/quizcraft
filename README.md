@@ -1,5 +1,9 @@
 # QuizCraft
 
+**[▶ Try QuizCraft online / Открыть конструктор](https://carluk0.github.io/quizcraft/)** · [Report feedback / Обратная связь](https://github.com/CARLUK0/quizcraft/issues)
+
+Бесплатно, без регистрации: создай тест с картинками, пройди его и отправь готовый HTML одногруппникам.
+
 **An offline-first, dependency-free interactive quiz builder.**  |  **Автономный конструктор интерактивных тестов.**
 
 QuizCraft lets students and teachers create small, shareable multiple-choice quizzes without accounts, paid services or a server. It is an early prototype (v0.1.0); feedback and contributions are welcome.
